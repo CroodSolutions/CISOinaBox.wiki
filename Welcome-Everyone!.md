@@ -1,1 +1,1 @@
-Welcome to the CISOinaBox wiki! This wiki resource will provide a blueprint, basic explanations and recommendations, for how to take advantage of the resources, templates, and tools/technologies that are resident here and will grow, evolve and mature over time.
+Welcome to the CISOinaBox wiki! This wiki resource will provide a blueprint, basic explanations and recommendations, for how to take advantage of the resources, templates, and tools/technologies that are resident. It will grow, evolve and mature over time.
