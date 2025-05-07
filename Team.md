@@ -7,7 +7,7 @@
 - [@whereduck](https://github.com/whereduck)
 - [@christian-taillon](https://github.com/christian-taillon)
 - [@MavHacker](https://github.com/MavHacker)
-- [@psychobutterfly](https://github.com/pyschobutterfly)
+- [@psychobutterfly](https://github.com/psychobutterfly)
 
 ## Collaborators
 
