@@ -1,1 +1,0 @@
-<p align="center">Developed with :coffee:&ensp;:tea: & :heart: by the core team and contributors ©️ 2025

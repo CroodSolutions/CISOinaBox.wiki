@@ -1,3 +1,0 @@
-# Security Operations Center - SOC
-
-## More to come...

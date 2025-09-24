@@ -1,3 +1,0 @@
-# Disaster Recovery - DR
-
-## More to come...

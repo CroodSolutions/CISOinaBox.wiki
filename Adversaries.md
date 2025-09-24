@@ -1,3 +1,0 @@
-# Understanding the Adversary
-
-## More to come...

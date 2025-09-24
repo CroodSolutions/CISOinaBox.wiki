@@ -1,22 +1,23 @@
-# CISO Knowledge Collaborative
+Don't Panic!!
 
-## Welcome to the CISOinaBox Wiki!!
+Security does not have to be a difficult or intimidating topic.  
 
-This project serves as a centralized hub of knowledge, tools, and recommendations for security professionals at all levels - from new CISOs at major corporations to technical professionals at small organizations who suddenly find themselves wearing the "security leader hat."
+If you are a small to medium sized organization looking to improve your security, start with a few basic things:
+ - Make sure you have antivirus setup on all machines / properly enabled.
+ - Use MFA everywhere you can.
+ - Select strong and unique passwords (sometimes a password manager can help).
+ - Set all your systems and software to auto-update or implement a process to manage updates and patches.
+ - Talk to your employees about phishing and malware (basic awareness).
+ - Take a closer look at what is internet facing, and get help if you have things that concern you in this regard.
+ - If possible, have someone take a look at your cloud email (O365 or gmail) settings and any firwalls or Wi-Fi configurations you may have.
+ - Be sure to back up your data and make sure you have back ups in a secure, different location from your busienss.  
 
-### Our Origins
-This initiative emerged from observations, discussions, and lessons learned within the cybersecurity team at Grand Canyon Education. Through dialogue with cybersecurity professionals across various industries, we recognized the need for a centralized, accessible, comprehensive knowledge base to help CISOs and other security professionals excel in their roles.
+This repository is intended to provide a basic overview of key knowledge area of security, for those ready to move beyond the few bullet points above.
 
-### What You'll Find Here
-- Practical security leadership guidance
-- Tools and frameworks for security program management
-- Implementation recommendations based on real-world experience
-- Resources tailored to different organizational sizes and maturity levels
+Here are a couple of other resources you can leverage:
 
-### Join Our Community
-We're building this repository through active collaboration and welcome your involvement. Whether you're sharing tools, documentation, or insights, your contributions will help security leaders better protect their organizations against today's evolving threats.
+ - https://www.accidentalciso.net/
+ - https://christiant.io//
+ - A basic overview video for SMB: https://www.youtube.com/watch?v=bp-dSKiBLIo
 
-The Core team members are listed here, and active contributors will be acknowledged in our Collaborators section. Don't hesitate to join this repository or explore other projects developed by our community!
-
-### How to Contribute
-Details to come...
+![image](https://github.com/user-attachments/assets/07cf6e82-e84e-4bc7-b29f-d9f88e0ead14)

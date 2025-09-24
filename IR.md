@@ -1,3 +1,0 @@
-# Incident Response - IR
-
-## More to come...

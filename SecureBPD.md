@@ -1,3 +1,0 @@
-# Secure Business Process Design
-
-## More to come...
