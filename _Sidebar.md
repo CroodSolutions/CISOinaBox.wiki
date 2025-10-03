@@ -1,6 +1,6 @@
 ### CISO in a Box
 
-* [01 - Getting Started](01-Getting-Started)
+* [01 Getting Started](Home)
 * [02 - Understanding Business Risk](02-Understanding-Business-Risk)
 * [03 - Understanding the Adversary](03-Understanding-the-Adversary)
 * [04 - Mapping Attack Surface](04-Mapping-Attack-Surface)
