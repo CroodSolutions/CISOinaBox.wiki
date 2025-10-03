@@ -1,6 +1,5 @@
 ### CISO in a Box
 
-* [Home](Home)
 * [01 - Getting Started](01-Getting-Started)
 * [02 - Understanding Business Risk](02-Understanding-Business-Risk)
 * [03 - Understanding the Adversary](03-Understanding-the-Adversary)
